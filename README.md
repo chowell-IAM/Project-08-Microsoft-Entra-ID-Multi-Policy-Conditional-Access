@@ -425,18 +425,67 @@ This reinforced the importance of evaluating all applicable Conditional Access p
 
 ## 15. Project Screenshots
 
-Screenshots document the following project phases:
+The following 28 screenshots provide visual evidence of the lab configuration, policy assignments, JSON validation, and What If simulation results.
 
-- Warehouse user provisioning
-- Microsoft Entra ID P2 license assignments
-- Security group configuration
-- Named location and IP range configuration
-- CA-06 MFA policy configuration
-- CA-07 location-based blocking policy configuration
-- Emergency administrator exclusions
-- JSON configuration validation
-- What If simulation results
-- Final Conditional Access policy overview
+### User Provisioning and Security Groups
+
+| Screenshot | Description |
+|---|---|
+| [01](Screenshots/Project8-01-Warehouse-Associates.png) | Warehouse user accounts |
+| [02](Screenshots/Project8-02-User%20properties%20showing%20department%20and%20job%20title.png) | Department and job title properties |
+| [03](Screenshots/Project8-03-Entra%20ID%20P2%20license%20assignments.png) | Entra ID P2 license assignments |
+| [04](Screenshots/Project8-04-Warehouse-Security-Group.png) | Warehouse security group |
+| [05](Screenshots/Project8-05-Warehouse-Group-Members.png) | Security group membership |
+
+### Named Location Configuration
+
+| Screenshot | Description |
+|---|---|
+| [06](Screenshots/Project8-06-Warehouse-Named-Location.png) | Warehouse named location |
+| [07](Screenshots/Project8-07-Warehouse-Trusted-IP-Range.png) | Approved Warehouse IP range |
+
+### CA-06 – Require Multifactor Authentication
+
+| Screenshot | Description |
+|---|---|
+| [08](Screenshots/Project8-08-MFA-Group-Assignment.png) | Warehouse group assignment |
+| [09](Screenshots/Project8-09-MFA-Admin-Exclusion.png) | Emergency administrator exclusion |
+| [10](Screenshots/Project8-10-MFA-Target-Resource.png) | SharePoint Online target resource |
+| [11](Screenshots/Project8-11-MFA-Grant-Control.png) | Require MFA grant control |
+| [12](Screenshots/Project8-12-MFA-Policy-Overview.png) | MFA policy overview |
+| [12A](Screenshots/Project8-12A-MFA-JSON-Validation.png) | MFA policy JSON validation |
+
+### CA-07 – Block Untrusted Locations
+
+| Screenshot | Description |
+|---|---|
+| [13](Screenshots/Project8-13-Block-Group-Assignment.png) | Warehouse group assignment |
+| [13A](Screenshots/Project8-13A-Block-Admin-Exclusion.png) | Emergency administrator exclusion |
+| [14](Screenshots/Project8-14-Block-Target-Resource.png) | SharePoint Online target resource |
+| [15B](Screenshots/Project8-15B-Block-Network-Include.png) | Include all network locations |
+| [15C](Screenshots/Project8-15C-Block-Network-Exclude.png) | Exclude approved Warehouse network |
+| [15D](Screenshots/Project8-15D-Block-Conditions.png) | Conditional Access conditions |
+| [16](Screenshots/Project8-16-Block-Grant-Control.png) | Block access grant control |
+| [17](Screenshots/Project8-17-Block-Policy-Overview.png) | Blocking policy overview |
+| [17A](Screenshots/Project8-17A-Block-JSON-Validation.png) | Blocking policy JSON validation |
+
+### What If Testing and Validation
+
+| Screenshot | Description |
+|---|---|
+| [18](Screenshots/Project8-18-WhatIf-Approved-Warehouse-Location.png) | Approved Warehouse location – MFA policy applies |
+| [18A](Screenshots/Project8-18A-WhatIf-Warehouse-Location-Exclusion.png) | Warehouse location exclusion |
+| [19](Screenshots/Project8-19-WhatIf-Unauthorized-Location.png) | Unauthorized location – both policies apply |
+| [20](Screenshots/Project8-20-WhatIf-Non-Warehouse-Employee.png) | Non-Warehouse employee policy evaluation |
+| [21](Screenshots/Project8-21-WhatIf-Emergency-Admin-Exclusion.png) | Emergency administrator policy evaluation |
+
+### Final Policy Configuration
+
+| Screenshot | Description |
+|---|---|
+| [22](Screenshots/Project8-22-Final-Conditional-Access-Overview.png) | Both Conditional Access policies in Report-only mode |
+
+[View all project screenshots](Screenshots/)
 
 ---
 
